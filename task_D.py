@@ -26,7 +26,7 @@ def memberFour():
 
 
 if __name__ == "__main__":
-    print(hammer())
+    print(hammer_task_0())
     print('call memberOne() ')
     print('call memberTwo() ')
     print('call memberThree() ')
