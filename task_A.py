@@ -1,7 +1,7 @@
 import random
 
 text = './news.txt'
-f = open(text, "r")
+f = open(text, "r",encoding='utf-8')
 print(f.read())
 
 
@@ -33,7 +33,7 @@ if __name__ == "__main__":
     print('call memberFour() ')
    
     # Task-1 - count the total number of words in the paragraph that contains vowel characters(a, e, i, o u)
-    
+
     # Task-2 - encode the paragraph by shifting the position of each character by a variable value e.g. I am a boy (1) -> J bn b cpz
 
     # Task-3 - Reverse the entire paragraph line by line e.g. I am a boy -> yob a ma I
