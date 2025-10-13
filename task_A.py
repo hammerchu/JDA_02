@@ -12,8 +12,16 @@ def hammer_task_0():
     result = random.sample(team, 1)
     return result
   
-def memberOne():
-    pass
+
+def vowels(text):
+    count = 0
+    words = text.split()
+    for word in words:
+        if any(v in word for v in "aeiouAEIOU"):
+            count += 1
+    return count
+
+
   
 def memberTwo():
     pass
