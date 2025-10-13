@@ -11,6 +11,11 @@ def hammer_task_0():
     team = ['hammer', 'billy', 'christina']
     result = random.sample(team, 1)
     return result
+
+def hammer_task_1():
+    '''Task-1 - count the total number of words in the paragraph that contains vowel characters(a, e, i, o u)'''
+
+    ...
   
 def memberOne():
     pass
