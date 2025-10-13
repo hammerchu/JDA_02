@@ -1,8 +1,8 @@
-# JDE7_02
+# JDA_02
 
 intro to branches and pull requests
 
-Git clone https://github.com/hammerchu/JDE7-02.git
+Git clone https://github.com/hammerchu/<the repo url>.git
 
 Create your own branch from **DEV** 
 
