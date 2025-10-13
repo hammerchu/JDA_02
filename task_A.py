@@ -1,8 +1,11 @@
 import random
+import re
+
 
 text = './news.txt'
 f = open(text, "r")
-print(f.read())
+file_content = f.read()
+print(file_content)
 
 
 def hammer_task_0():
@@ -12,10 +15,12 @@ def hammer_task_0():
     result = random.sample(team, 1)
     return result
 
-def hammer_task_1():
+def hammer_task_1(input_text):
     '''Task-1 - count the total number of words in the paragraph that contains vowel characters(a, e, i, o u)'''
-
-    ...
+    print('---')
+    print(input_text)
+    print('---')
+    return len(re.findall(r'\b[aeiouAEIOU]+\b', input_text))
   
 def memberOne():
     pass
@@ -31,11 +36,8 @@ def memberFour():
 
 
 if __name__ == "__main__":
-    print(hammer())
-    print('call memberOne() ')
-    print('call memberTwo() ')
-    print('call memberThree() ')
-    print('call memberFour() ')
+
+    print('Number of words with vowel characters: ',hammer_task_1(file_content)) # test for task-1
    
     # Task-1 - count the total number of words in the paragraph that contains vowel characters(a, e, i, o u)
     
