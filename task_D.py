@@ -1,8 +1,9 @@
 import random
 
 text = './news.txt'
-f = open(text, "r")
-print(f.read())
+f = open(text, "r",encoding="utf-8")
+file_context = f.read()
+print(file_context)
 
 
 def hammer_task_0():
@@ -19,8 +20,10 @@ def memberTwo():
     pass
   
 def memberThree():
-    pass
-  
+    lines = file_context.splitlines()  # Split the text into a list of lines
+    reversed_lines = [line[::-1] for line in lines]  # Reverse each line
+    reversed_text = "\n".join(reversed_lines)  # Join the reversed lines back
+    return reversed_text
 def memberFour():
     pass
 
@@ -30,6 +33,7 @@ if __name__ == "__main__":
     print('call memberOne() ')
     print('call memberTwo() ')
     print('call memberThree() ')
+    print(memberThree())
     print('call memberFour() ')
    
     # Task-1 - count the total number of words in the paragraph that contains vowel characters(a, e, i, o u)
