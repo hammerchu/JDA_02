@@ -13,8 +13,28 @@ def hammer_task_0():
     return result
   
 def memberOne():
-    pass
-  
+    with open('./news.txt', "r", encoding="utf-8") as f: 
+        content = f.read()
+    
+    words = content.split()
+    vowels = 'aeiouAEIOU'  
+    
+    count = 0
+    for word in words:
+        has_vowel = False  
+        
+        for letter in word:
+            if letter in vowels:
+                has_vowel = True
+        
+        if has_vowel:
+            count += 1
+    
+    return count
+print(memberOne())
+
+
+
 def memberTwo():
     pass
   
