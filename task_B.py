@@ -11,6 +11,9 @@ def hammer_task_0():
     team = ['hammer', 'billy', 'christina']
     result = random.sample(team, 1)
     return result
+
+def cordelia_task1():
+    ...
   
 def memberOne():
     pass
